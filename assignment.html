@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aadesh — Assignments</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .assignment .viewer { min-height: 320px; }
+    .pdf-embed { width: 100%; height: 320px; border: none; }
+    .viewer-actions { margin-top: 8px; }
+    .btn { 
+      display: inline-block; 
+      padding: 6px 12px; 
+      background: #444; 
+      color: #fff; 
+      text-decoration: none; 
+      border-radius: 6px;
+    }
+    .btn:hover { background: #666; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">Assignments</div>
+    <nav>
+      <a class="btn-ghost" href="index.html" rel="noopener">← Back to Portfolio</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="assignments-grid">
+      
+      <div class="assignment card">
+        <h3>Full Stack</h3>
+        <div class="viewer">
+          <embed src="fullstack.pdf" type="application/pdf" class="pdf-embed" />
+          <div class="viewer-actions">
+            <a href="fullstack.pdf" target="_blank" class="btn">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="assignment card">
+        <h3>HTML</h3>
+        <div class="viewer">
+          <embed src="html.pdf" type="application/pdf" class="pdf-embed" />
+          <div class="viewer-actions">
+            <a href="html.pdf" target="_blank" class="btn">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="assignment card">
+        <h3>CSS</h3>
+        <div class="viewer">
+          <embed src="css.pdf" type="application/pdf" class="pdf-embed" />
+          <div class="viewer-actions">
+            <a href="css.pdf" target="_blank" class="btn">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="assignment card">
+        <h3>JavaScript</h3>
+        <div class="viewer">
+          <embed src="javascript.pdf" type="application/pdf" class="pdf-embed" />
+          <div class="viewer-actions">
+            <a href="javascript.pdf" target="_blank" class="btn">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="assignment card">
+        <h3>Bootstrap Framework</h3>
+        <div class="viewer">
+          <embed src="bootstrap.pdf" type="application/pdf" class="pdf-embed" />
+          <div class="viewer-actions">
+            <a href="bootstrap.pdf" target="_blank" class="btn">View</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Aadesh Marasini</footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
